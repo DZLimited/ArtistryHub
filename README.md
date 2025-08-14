@@ -45,7 +45,7 @@ ArtistryHub/
 
 1. **Clone the Repository**
 ```sh
-git clone https://github.com/yourusername/ArtistryHub.git
+git clone https://github.com/DZLimited/ArtistryHub.git
 cd ArtistryHub
 ```
 
