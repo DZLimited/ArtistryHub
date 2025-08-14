@@ -1,97 +1,98 @@
-This is a new [**React Native**](https://reactnative.dev) project, bootstrapped using [`@react-native-community/cli`](https://github.com/react-native-community/cli).
+# ArtistryHub 🎨
 
-# Getting Started
+ArtistryHub is a React Native CLI mobile application for artists to showcase their artworks, view other artists' works, save favorites, and rate them. 
+It uses Firebase for authentication, storage, and Firestore database.
 
-> **Note**: Make sure you have completed the [Set Up Your Environment](https://reactnative.dev/docs/set-up-your-environment) guide before proceeding.
+## 📌 Features
 
-## Step 1: Start Metro
+- **User Authentication** (Signup/Login via Firebase)
+- **Upload Artworks** with image picker
+- **View Artworks** in grid layout
+- **Search Artworks** by category, rating, or title
+- **Save Favorite Artworks** for later viewing
+- **Rate and Review Artworks** with modal pop-up
+- **Profile Management** with user details
+- **Other User Profiles** with ratings
 
-First, you will need to run **Metro**, the JavaScript build tool for React Native.
+## 🛠 Tech Stack
 
-To start the Metro dev server, run the following command from the root of your React Native project:
+- **Frontend:** React Native CLI, JavaScript
+- **Backend:** Firebase (Firestore, Authentication, Storage)
+- **Libraries:** 
+  - `@react-navigation/native`
+  - `react-native-image-picker`
+  - `firebase`
+  - `react-native-vector-icons`
+  - `react-native-gesture-handler`
+  - `react-native-reanimated`
 
-```sh
-# Using npm
-npm start
+## 📂 Project Structure
 
-# OR using Yarn
-yarn start
+```
+ArtistryHub/
+│── android/               # Native Android project files
+│── ios/                   # Native iOS project files
+├── assets/                # Images, icons, constants
+├── components/            # Reusable components (ArtworkCard, CustomList, etc.)
+├── screens/               # App screens (HomeScreen, DetailViewScreen, etc.)
+├── navigation/            # Navigation setup
+├── firebaseConfig.js      # Firebase configuration
+│── App.js                 # Entry point
+│── package.json           # Project dependencies
 ```
 
-## Step 2: Build and run your app
+## 🔧 Installation & Setup
 
-With Metro running, open a new terminal window/pane from the root of your React Native project, and use one of the following commands to build and run your Android or iOS app:
-
-### Android
-
+1. **Clone the Repository**
 ```sh
-# Using npm
-npm run android
-
-# OR using Yarn
-yarn android
+git clone https://github.com/yourusername/ArtistryHub.git
+cd ArtistryHub
 ```
 
-### iOS
-
-For iOS, remember to install CocoaPods dependencies (this only needs to be run on first clone or after updating native deps).
-
-The first time you create a new project, run the Ruby bundler to install CocoaPods itself:
-
+2. **Install Dependencies**
 ```sh
-bundle install
+npm install
 ```
 
-Then, and every time you update your native dependencies, run:
-
+3. **Install Pods for iOS (if using macOS)**
 ```sh
-bundle exec pod install
+cd ios && pod install && cd ..
 ```
 
-For more information, please visit [CocoaPods Getting Started guide](https://guides.cocoapods.org/using/getting-started.html).
+4. **Firebase Setup**
+   - Create a Firebase project in [Firebase Console](https://console.firebase.google.com/)
+   - Enable **Authentication**, **Cloud Firestore**, and **Storage**
+   - Download `google-services.json` (for Android) and `GoogleService-Info.plist` (for iOS)
+   - Place them in the correct directories:
+     - Android: `/android/app/google-services.json`
+     - iOS: `/ios/GoogleService-Info.plist`
+   - Update `firebaseConfig.js` with your Firebase credentials.
 
+5. **Run the App**
 ```sh
-# Using npm
-npm run ios
-
-# OR using Yarn
-yarn ios
+npx react-native run-android   # For Android
+npx react-native run-ios       # For iOS (Mac required)
 ```
 
-If everything is set up correctly, you should see your new app running in the Android Emulator, iOS Simulator, or your connected device.
+## 📱 Screens Overview
 
-This is one way to run your app — you can also build it directly from Android Studio or Xcode.
+- **HomeScreen:** Displays artworks in a masonry grid with search.
+- **DetailViewScreen:** Shows artwork details and allows rating.
+- **FavoritesScreen:** Displays saved artworks.
+- **UploadScreen:** Allows uploading of new artwork with image picker.
+- **ProfileScreen:** Displays and edits user profile.
+- **OtherUserProfile:** Shows other artists' uploaded works.
 
-## Step 3: Modify your app
+## 🚀 Future Improvements
 
-Now that you have successfully run the app, let's make changes!
+- Add real-time chat between artists
+- Implement push notifications
+- Add categories & filters
+- Support for video artworks
 
-Open `App.tsx` in your text editor of choice and make some changes. When you save, your app will automatically update and reflect these changes — this is powered by [Fast Refresh](https://reactnative.dev/docs/fast-refresh).
+## 📄 License
 
-When you want to forcefully reload, for example to reset the state of your app, you can perform a full reload:
+This project is licensed under the MIT License - feel free to use and modify.
 
-- **Android**: Press the <kbd>R</kbd> key twice or select **"Reload"** from the **Dev Menu**, accessed via <kbd>Ctrl</kbd> + <kbd>M</kbd> (Windows/Linux) or <kbd>Cmd ⌘</kbd> + <kbd>M</kbd> (macOS).
-- **iOS**: Press <kbd>R</kbd> in iOS Simulator.
-
-## Congratulations! :tada:
-
-You've successfully run and modified your React Native App. :partying_face:
-
-### Now what?
-
-- If you want to add this new React Native code to an existing application, check out the [Integration guide](https://reactnative.dev/docs/integration-with-existing-apps).
-- If you're curious to learn more about React Native, check out the [docs](https://reactnative.dev/docs/getting-started).
-
-# Troubleshooting
-
-If you're having issues getting the above steps to work, see the [Troubleshooting](https://reactnative.dev/docs/troubleshooting) page.
-
-# Learn More
-
-To learn more about React Native, take a look at the following resources:
-
-- [React Native Website](https://reactnative.dev) - learn more about React Native.
-- [Getting Started](https://reactnative.dev/docs/environment-setup) - an **overview** of React Native and how setup your environment.
-- [Learn the Basics](https://reactnative.dev/docs/getting-started) - a **guided tour** of the React Native **basics**.
-- [Blog](https://reactnative.dev/blog) - read the latest official React Native **Blog** posts.
-- [`@facebook/react-native`](https://github.com/facebook/react-native) - the Open Source; GitHub **repository** for React Native.
+---
+💡 *Developed with ❤️ for the art community*
